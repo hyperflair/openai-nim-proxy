@@ -22,10 +22,10 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 
 // Model mapping (adjust based on available NIM models)
 const MODEL_MAPPING = {
-  'kimi-v1': 'moonshotai/kimi-k2-thinking',
-  'kevin4.6': 'Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled',
+  'kimik2.6': 'moonshotai/kimi-k2.6',
+  'Nemo': 'nvidia/nemotron-3-ultra-550b-a55b',
   'deepseek-3.1-terminus': 'deepseek-ai/deepseek-v3_1-terminus',
-  'deepseek-3.2': 'deepseek-ai/deepseek-v3_2',
+  'deepseek-4': 'deepseek-ai/deepseek-v4-pro',
   'qwen-3.5': 'qwen/qwen3.5-397b-a17b',
   'llama-4-maverick': 'meta/llama-4-maverick-17b-128e-instruct',
   'mistral-large-3': 'mistralai/mistral-large-3-675b-instruct-2512' 
